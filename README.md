@@ -10,6 +10,8 @@ Runs in any modern browser, on desktop or phone.
 
 新作品：用真實平面圖照比例蓋出的一整棟房子（13 個空間，Blender Cycles 打光），每個導覽站是 360° 光線追蹤全景，也可以一間間走或用第一人稱走：https://0smallcat0.github.io/interactive-3d-room/house/
 
+<a href="https://0smallcat0.github.io/interactive-3d-room/house/"><img src="house/cover.jpg" width="49%" alt="Glencoe house: the Great Room tour stop, a 360° path-traced view"></a> <a href="https://0smallcat0.github.io/interactive-3d-room/house/"><img src="house/dollhouse.jpg" width="49%" alt="Glencoe house: the cut-away dollhouse view of the whole floor"></a>
+
 瀏覽器直接開，免安裝，電腦和手機都能用。
 
 A 4.2 × 5.0 m studio furnished with six real IKEA Taiwan products, each built to the size printed on its product page. Prices and product links are shown, with a running total. Each piece is a look-alike model generated from its category and listed size, so you can see how it fits in the room. Walk inside at eye height with a floor-plan map that shows where you stand. The room's daylight is baked in Blender Cycles; furniture gets live sun shadows, so moved pieces still cast correct shadows.
