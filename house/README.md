@@ -23,6 +23,8 @@ A real architectural floor plan is traced to scale and built into a complete sin
   - 小地圖就是原平面圖，標出你的位置、視線方向和所在的房間。
 - **First-person mode.** On a computer, the mouse turns your head, W A S D walks, Shift runs, with footsteps; you bump into walls and furniture the way you would in the real house.
   - 第一人稱：電腦上滑鼠轉頭、W A S D 走、Shift 跑，有腳步聲；會撞到牆和家具，跟在真的房子裡走一樣。
+- **Arrange the furniture yourself.** Press *Arrange* to drag, rotate (45°), add or remove pieces; a piece turns red when it overlaps another, and the layout is saved in your browser. Where a piece is moved away, the floor switches to a second lightmap baked without furniture, so no baked shadow is left behind. *Reset layout* puts everything back.
+  - 自己擺家具：按 *Arrange* 可以拖曳、轉 45°、加入或移除家具；跟別件重疊會變紅，擺法存在瀏覽器裡。家具搬走的地方，地板改用另一張「沒有家具」烘的光照圖，不會留下原本的陰影；*Reset layout* 回到原樣。
 - **English / 中文** toggle.
 
 Built with three.js and Blender. Every plan goes through the same steps: trace the plan, build and bake the house, render the tour stops, and open it in one shared viewer whose only per-house input is a small settings file.

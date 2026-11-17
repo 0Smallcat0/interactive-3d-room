@@ -145,5 +145,8 @@
   "else": "Garden"
  },
  "pano": true,
- "arrange": false
+ "arrange": true,
+ "lead": false,
+ "lm0": true,
+ "desc_features": "baked Cycles lighting, 360° path-traced tour stops, room-to-room walking, first-person mode, a dollhouse view, and furniture you can drag, rotate, add or remove."
 }

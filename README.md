@@ -6,9 +6,9 @@
 
 Runs in any modern browser, on desktop or phone.
 
-**New: a whole house built from a real floor plan:** 13 rooms traced to scale, lit with Blender Cycles; open any tour stop as a 360° path-traced view, then walk room to room or in first person: https://0smallcat0.github.io/interactive-3d-room/house/
+**New: a whole house built from a real floor plan:** 13 rooms traced to scale, lit with Blender Cycles; open any tour stop as a 360° path-traced view, then walk room to room or in first person, and rearrange the furniture yourself (drag, rotate, add, remove): https://0smallcat0.github.io/interactive-3d-room/house/
 
-新作品：用真實平面圖照比例蓋出的一整棟房子（13 個空間，Blender Cycles 打光），每個導覽站是 360° 光線追蹤全景，也可以一間間走或用第一人稱走：https://0smallcat0.github.io/interactive-3d-room/house/
+新作品：用真實平面圖照比例蓋出的一整棟房子（13 個空間，Blender Cycles 打光），每個導覽站是 360° 光線追蹤全景，也可以一間間走或用第一人稱走，家具可以自己拖曳、旋轉、加入、移除：https://0smallcat0.github.io/interactive-3d-room/house/
 
 <a href="https://0smallcat0.github.io/interactive-3d-room/house/"><img src="house/cover.jpg" width="49%" alt="Glencoe house: the Great Room tour stop, a 360° path-traced view"></a> <a href="https://0smallcat0.github.io/interactive-3d-room/house/"><img src="house/dollhouse.jpg" width="49%" alt="Glencoe house: the cut-away dollhouse view of the whole floor"></a>
 
