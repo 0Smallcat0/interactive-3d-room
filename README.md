@@ -1,4 +1,4 @@
-# Interactive 3D room with real products · 互動 3D 房間（真實商品）
+# Interactive 3D room: arrange furniture and walk through · 互動 3D 房間：擺家具、走進去看
 
 **▶ Open the room (no download, no install): https://0smallcat0.github.io/interactive-3d-room/**
 
@@ -14,9 +14,9 @@ Runs in any modern browser, on desktop or phone.
 
 瀏覽器直接開，免安裝，電腦和手機都能用。
 
-A 4.2 × 5.0 m studio furnished with six real IKEA Taiwan products, each built to the size printed on its product page. Prices and product links are shown, with a running total. Each piece is a look-alike model generated from its category and listed size, so you can see how it fits in the room. Walk inside at eye height with a floor-plan map that shows where you stand. The room's daylight is baked in Blender Cycles; furniture gets live sun shadows, so moved pieces still cast correct shadows.
+A layout demo in a 4.2 × 5.0 m studio with six pieces of furniture. Their sizes follow IKEA Taiwan product pages, and each piece is a look-alike model generated from its category and listed size, so you can see how it fits in the room. Walk inside at eye height with a floor-plan map that shows where you stand. The room's daylight is baked in Blender Cycles; furniture gets live sun shadows, so moved pieces still cast correct shadows.
 
-一間 4.2 × 5.0 公尺的套房，放了 6 件 IKEA 台灣真的在賣的家具，尺寸照官網商品頁，旁邊顯示價格、商品連結和總價。家具是照類別和商品頁尺寸生成的類似外形，用來看東西在空間裡怎麼擺。可以用視線高度走進房間，左上角平面圖標出你站的位置；房間的日光用 Blender Cycles 烘焙，家具的陽光影子即時算，搬動後影子照樣對。
+一間 4.2 × 5.0 公尺套房的擺設 demo，放了 6 件家具，尺寸參考 IKEA 台灣商品頁；家具是照類別和尺寸生成的類似外形，用來看東西在空間裡怎麼擺。可以用視線高度走進房間，左上角平面圖標出你站的位置；房間的日光用 Blender Cycles 烘焙，家具的陽光影子即時算，搬動後影子照樣對。
 
 How to use · 怎麼用：
 

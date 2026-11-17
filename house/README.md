@@ -13,10 +13,10 @@ A real architectural floor plan is traced to scale and built into a complete sin
 - **The whole house, to scale.** Thirteen rooms and five terraces sit on a 324 m² footprint, and the furniture is placed by the plan's labels.
   - The traced walls overlap the drawn walls at IoU 0.96.
   - 整棟照比例：13 個空間、5 個露台，佔地 324 m²，家具照平面圖標示擺放；描出的牆和原圖牆線重合度（IoU）0.96。
-- **Light baked in Blender Cycles.** Sunlight from a real sky, bounce light, and warm interior lights are baked into a 4096² lightmap, so it looks right on a phone too.
-  - 光線用 Blender Cycles 烘焙：真實天空的日光、反射光和室內暖光烘成 4096² 光照圖，手機上也看得到。
-- **Photoreal stops.** Every guided-tour stop opens on a full 360° path-traced render of that room, so you can drag to look around a photo-quality view. Walk away or open the dollhouse, and it hands over to the live 3D model.
-  - 照片級導覽站：每個導覽站都是該房間的 360° 光線追蹤全景，拖曳就能環顧。走開或切俯瞰時，會換回即時 3D 模型。
+- **Light baked in Blender Cycles.** Sunlight from a physically based sky, bounce light, and warm interior lights are baked into a 4096² lightmap, so it looks right on a phone too.
+  - 光線用 Blender Cycles 烘焙：物理天空模型的日光、反射光和室內暖光烘成 4096² 光照圖，手機上也看得到。
+- **Path-traced stops.** Every guided-tour stop opens on a full 360° path-traced render of that room, so you can drag to look around. Walk away or open the dollhouse, and it hands over to the live 3D model.
+  - 光線追蹤導覽站：每個導覽站都是該房間的 360° 光線追蹤全景，拖曳就能環顧。走開或切俯瞰時，會換回即時 3D 模型。
 - **Walk, dollhouse, guided tour.** Click the floor to walk there along a real path that goes around walls and furniture. Or flip to a cut-away dollhouse, or press *Guided tour*.
   - 走動／俯瞰模型／自動導覽：點地板就沿著繞開牆和家具的路線走過去；也可以切成掀頂的模型俯瞰，或按自動導覽。
 - **The original plan is the map.** The minimap is the architect's drawing, with your position, view direction, and current room highlighted.
