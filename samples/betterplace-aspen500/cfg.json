@@ -125,6 +125,50 @@
     "src": "stills/exterior.jpg",
     "cap": "Front exterior"
    }
-  ]
+  ],
+  "facts": [
+   [
+    "500",
+    "sq ft"
+   ],
+   [
+    "1",
+    "bedroom"
+   ],
+   [
+    "1",
+    "bathroom"
+   ],
+   [
+    "22′6″ × 22′5″",
+    "footprint"
+   ]
+  ],
+  "included": [
+   "Open-concept kitchen and living room",
+   "Full kitchen with full-size appliances and a large island that doubles as a dining table",
+   "Space for a cozy dining nook",
+   "Bedroom and bathroom grouped in a private zone",
+   "In-unit washer/dryer closet next to the bathroom",
+   "Built-in space for an air conditioner",
+   "Water, gas and electric connections planned into the design",
+   "Plans and permit paperwork prepared by the builder"
+  ],
+  "upgrades": [
+   "Floating shower bench",
+   "Panel-ready appliances",
+   "Bi-fold doors",
+   "Exposed beam",
+   "Towel warmer",
+   "Landscaping work",
+   "Vaulted ceiling",
+   "Freestanding bathtub",
+   "Pot filler faucet",
+   "EV charger outlet",
+   "Built-in microwave drawer",
+   "Smart home features"
+  ],
+  "slot_note": "Your option list and price book appear here. Upgrade names above are from the public Aspen page; no prices are shown.",
+  "specs_m": "Better Place Design & Build · 500 sq ft · 1 bed · 1 bath"
  }
 }

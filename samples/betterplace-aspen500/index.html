@@ -109,6 +109,9 @@ body.pv #up,body.pv #map,body.pv #bar,body.pv #hint,body.pv #b-rooms,body.pv #st
  #hint{top:148px;bottom:auto;font-size:11px}
 }
 </style>
+<link rel="preload" as="image" href="cover.jpg" media="(min-width:821px)">
+<link rel="preload" as="image" href="cover_m.jpg" media="(max-width:820px)">
+<link rel="preload" as="image" href="pano/m/stop0.jpg" crossorigin="anonymous">
 </head>
 <body>
 <div id="view"></div>
@@ -155,7 +158,7 @@ body.pv #up,body.pv #map,body.pv #bar,body.pv #hint,body.pv #b-rooms,body.pv #st
   </form>
   <div id="sent" style="display:none"><p style="margin:14px 0 8px" data-i="sent">Sent. This is the record the builder gets:</p><div class="sum" id="sentJson"></div><div class="row2"><button type="button" class="btn" id="b-close2" data-i="close">Close</button></div></div>
 </div></div>
-<div id="load"><div class="in"><h1>Aspen 500</h1><p data-i="loading">Loading the Aspen 500 tour</p><div class="pb"><i></i></div><img src="map.png" alt="Original floor plan"></div></div>
+<div id="load" class="cover"><picture><source media="(max-width:820px)" srcset="cover_m.jpg"><img class="bg" src="cover.jpg" alt=""></picture><div class="in"><h1>Aspen 500</h1><p data-i="loading">Loading the Aspen 500 tour</p><div class="pb"><i></i></div></div></div>
 <script type="module" src="app.js"></script>
 </body>
 </html>
