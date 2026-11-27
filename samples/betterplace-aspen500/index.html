@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Aspen 500 — Interactive Walkthrough Sample</title>
+<title>Aspen 500 ADU · 3D Tour (Concept) · Better Place Design &amp; Build</title>
 <meta name="robots" content="noindex">
-<meta name="description" content="A real 2D floor plan traced to scale and turned into a walk-through 3D home in the browser: baked Cycles lighting, room-to-room walking, a guided tour, first-person mode and a dollhouse view.">
+<meta name="description" content="A real 2D floor plan traced to scale and turned into a walk-through 3D home in the browser: path-traced 360° room views, room-to-room walking, a dollhouse view and a floor-plan minimap.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
 <style>
@@ -140,7 +140,7 @@ body.pv #up,body.pv #map,body.pv #bar,body.pv #hint,body.pv #b-rooms,body.pv #st
   <span class="sep hide-m"></span>
   <button id="b-up" data-i="pers">Arrange</button>
 </div>
-<div id="lang" class="panel"><button data-l="en" class="on">EN</button><button data-l="zh">中文</button></div>
+
 <div id="hint" data-i="hint">Drag to look around · Click the floor to walk there · W A S D</div>
 <div id="modal"><div class="card panel">
   <h2 data-i="leadTitle">Request this configuration</h2>
@@ -155,7 +155,7 @@ body.pv #up,body.pv #map,body.pv #bar,body.pv #hint,body.pv #b-rooms,body.pv #st
   </form>
   <div id="sent" style="display:none"><p style="margin:14px 0 8px" data-i="sent">Sent. This is the record the builder gets:</p><div class="sum" id="sentJson"></div><div class="row2"><button type="button" class="btn" id="b-close2" data-i="close">Close</button></div></div>
 </div></div>
-<div id="load"><div class="in"><h1>Aspen 500</h1><p data-i="loading">Loading the ADU — about 11 MB</p><div class="pb"><i></i></div><img src="map.png" alt="Original floor plan"></div></div>
+<div id="load"><div class="in"><h1>Aspen 500</h1><p data-i="loading">Loading the Aspen 500 tour</p><div class="pb"><i></i></div><img src="map.png" alt="Original floor plan"></div></div>
 <script type="module" src="app.js"></script>
 </body>
 </html>

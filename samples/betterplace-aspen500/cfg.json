@@ -2,46 +2,33 @@
  "id": "betterplace-aspen500",
  "title_en": "Aspen 500 · Better Place Design & Build",
  "title_short": "Aspen 500",
- "page_title": "Aspen 500 — Interactive Walkthrough Sample",
+ "page_title": "Aspen 500 ADU · 3D Tour (Concept) · Better Place Design & Build",
  "noindex": true,
- "load_en": "Loading the ADU — about 11 MB",
- "load_zh": "載入房子中，約 11 MB",
+ "load_en": "Loading the Aspen 500 tour",
  "stops": [
-  {
-   "room": "Front Yard",
-   "at": [
-    -160,
-    538
-   ],
-   "look": [
-    293,
-    538
-   ],
-   "pitch": 0.02
-  },
   {
    "room": "Living Room",
    "at": [
-    625,
-    525
+    380,
+    560
    ],
    "look": [
-    330,
+    700,
     720
    ],
-   "pitch": -0.1
+   "pitch": -0.08
   },
   {
    "room": "Kitchen",
    "at": [
-    615,
-    540
+    606,
+    600
    ],
    "look": [
-    930,
-    690
+    935,
+    640
    ],
-   "pitch": -0.16
+   "pitch": -0.12
   },
   {
    "room": "Bedroom",
@@ -50,46 +37,34 @@
     420
    ],
    "look": [
-    740,
-    190
+    720,
+    180
    ],
    "pitch": -0.1
   },
   {
    "room": "Bath",
    "at": [
-    500,
-    335
+    480,
+    262
    ],
    "look": [
-    455,
-    165
+    372,
+    200
    ],
-   "pitch": -0.28
+   "pitch": -0.18
   },
   {
-   "room": "Hall",
+   "room": "Front Yard",
    "at": [
-    505,
-    425
+    40,
+    760
    ],
    "look": [
-    360,
-    420
+    300,
+    560
    ],
-   "pitch": -0.12
-  },
-  {
-   "room": "Backyard",
-   "at": [
-    630,
-    -200
-   ],
-   "look": [
-    630,
-    300
-   ],
-   "pitch": -0.02
+   "pitch": 0.06
   }
  ],
  "lawn": "#9ab87a",
@@ -114,11 +89,6 @@
   ],
   "else": "Backyard"
  },
- "outdoor_zh": {
-  "Front Step": "門口",
-  "Front Yard": "前院",
-  "Backyard": "後院"
- },
  "doll": {
   "h": 12,
   "dx": 4,
@@ -126,6 +96,35 @@
   "min": 5,
   "max": 30
  },
- "start": 1,
- "arrange": false
+ "start": 0,
+ "arrange": false,
+ "pano": true,
+ "lead": false,
+ "desc_features": "path-traced 360° room views, room-to-room walking, a dollhouse view and a floor-plan minimap.",
+ "brand": {
+  "builder": "Better Place Design & Build",
+  "plan": "Aspen 500",
+  "specs": "500 sq ft · 1 bed · 1 bath · 22′6″ × 22′5″ ADU",
+  "cta_url": "https://tools.betterplacedesignbuild.com/book",
+  "cta_label": "Request pricing",
+  "note": "Unofficial concept built from the published Aspen 500 floor plan. Finishes and furnishings are illustrative.",
+  "stills": [
+   {
+    "src": "stills/living.jpg",
+    "cap": "Living room"
+   },
+   {
+    "src": "stills/kitchen.jpg",
+    "cap": "Kitchen"
+   },
+   {
+    "src": "stills/bath.jpg",
+    "cap": "Bath"
+   },
+   {
+    "src": "stills/exterior.jpg",
+    "cap": "Front exterior"
+   }
+  ]
+ }
 }

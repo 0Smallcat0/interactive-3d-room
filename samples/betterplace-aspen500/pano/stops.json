@@ -1,0 +1,82 @@
+[
+ {
+  "room": "Living Room",
+  "x": -2.537,
+  "z": 0.884,
+  "floor": 0.0,
+  "yaw0": -2.0344,
+  "px": [
+   380,
+   560
+  ],
+  "orig_px": [
+   380,
+   560
+  ],
+  "img": "pano/stop0.jpg"
+ },
+ {
+  "room": "Kitchen",
+  "x": -0.253,
+  "z": 1.289,
+  "floor": 0.0,
+  "yaw0": -1.6918,
+  "px": [
+   606,
+   600
+  ],
+  "orig_px": [
+   606,
+   600
+  ],
+  "img": "pano/stop1.jpg"
+ },
+ {
+  "room": "Bedroom",
+  "x": 0.091,
+  "z": -0.531,
+  "floor": 0.0,
+  "yaw0": -0.3218,
+  "px": [
+   640,
+   420
+  ],
+  "orig_px": [
+   640,
+   420
+  ],
+  "img": "pano/stop2.jpg"
+ },
+ {
+  "room": "Bath",
+  "x": -1.526,
+  "z": -2.128,
+  "floor": 0.0,
+  "yaw0": 1.0497,
+  "px": [
+   480,
+   262
+  ],
+  "orig_px": [
+   480,
+   262
+  ],
+  "img": "pano/stop3.jpg"
+ },
+ {
+  "room": "Front Yard",
+  "x": -5.973,
+  "z": 2.906,
+  "floor": 0.0,
+  "yaw0": -0.9151,
+  "px": [
+   40,
+   760
+  ],
+  "orig_px": [
+   40,
+   760
+  ],
+  "img": "pano/stop4.jpg"
+ }
+]
