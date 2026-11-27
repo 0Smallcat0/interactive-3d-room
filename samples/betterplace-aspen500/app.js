@@ -4727,10 +4727,6 @@ void main() {
 #sheet .row button{all:unset;cursor:pointer;padding:9px 12px;border-radius:10px;border:1px solid var(--line);font-size:13px;font-weight:500}
 #sheet .x{all:unset;cursor:pointer;position:absolute;right:12px;top:8px;font-size:26px;line-height:1;padding:4px 8px;color:var(--muted)}
 #sheet .fine{margin-top:12px}
-#load.cover{transition:opacity .35s}#load.cover:not(.pre){background:#2b2723}#load.cover:not(.pre) .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;margin:0;opacity:1;mix-blend-mode:normal}
-#load.cover:not(.pre)::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(20,16,12,.55))}
-#load.cover:not(.pre) .in{position:absolute;left:0;right:0;bottom:9%;width:auto;z-index:1;margin:0 auto;max-width:420px}#load.cover:not(.pre) h1{color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.45)}
-#load.cover:not(.pre) p{color:rgba(255,255,255,.88);margin:0}#load.cover:not(.pre) .pb{display:none}
 @media (max-width:820px){
 #b-rooms{display:inline-block!important}#stops.open{display:flex!important}#top .k{display:none}
 .only-m{display:inline-block!important}
