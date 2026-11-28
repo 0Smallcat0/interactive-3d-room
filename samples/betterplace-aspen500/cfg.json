@@ -34,7 +34,7 @@
    "room": "Bedroom",
    "at": [
     680,
-    425
+    401
    ],
    "look": [
     720,
@@ -97,10 +97,9 @@
   "max": 30
  },
  "start": 0,
- "arrange": false,
  "pano": true,
  "lead": false,
- "desc_features": "path-traced 360° room views, room-to-room walking, a dollhouse view and a floor-plan minimap.",
+ "desc_features": "path-traced 360° room views, room-to-room walking, furniture you can move, a dollhouse view and a floor-plan minimap.",
  "brand": {
   "builder": "Better Place Design & Build",
   "plan": "Aspen 500",
@@ -170,5 +169,8 @@
   ],
   "slot_note": "Your option list and price book appear here. Upgrade names above are from the public Aspen page; no prices are shown.",
   "specs_m": "Better Place Design & Build · 500 sq ft · 1 bed · 1 bath"
- }
+ },
+ "collide": true,
+ "solid": true,
+ "lm0": true
 }
