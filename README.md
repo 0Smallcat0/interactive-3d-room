@@ -10,6 +10,10 @@ Runs in any modern browser, on desktop or phone.
 
 新作品：用真實平面圖照比例蓋出的一整棟房子（13 個空間，Blender Cycles 打光），每個導覽站是 360° 光線追蹤全景，也可以一間間走或用第一人稱走，家具可以自己拖曳、旋轉、加入、移除：https://0smallcat0.github.io/interactive-3d-room/house/
 
+The house tour downloads about 30 MB the first time (the page says so), so on a phone use Wi-Fi. Its "Ask about this home" form asks for a name, email and phone number and only keeps them in your own browser (localStorage); nothing is sent anywhere unless the site owner sets a `lead_url`.
+
+房子導覽第一次載入約 30 MB（頁面上有寫），手機請用 Wi-Fi。「Ask about this home」表單會要姓名、email、電話，只存在你自己的瀏覽器（localStorage）裡，除非站主另外設定 `lead_url`，否則不會送到任何地方。
+
 <a href="https://0smallcat0.github.io/interactive-3d-room/house/"><img src="house/cover.jpg" width="49%" alt="Glencoe house: the Great Room tour stop, a 360° path-traced view"></a> <a href="https://0smallcat0.github.io/interactive-3d-room/house/"><img src="house/dollhouse.jpg" width="49%" alt="Glencoe house: the cut-away dollhouse view of the whole floor"></a>
 
 瀏覽器直接開，免安裝，電腦和手機都能用。
