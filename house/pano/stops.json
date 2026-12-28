@@ -13,7 +13,8 @@
    697,
    1015
   ],
-  "img": "pano/stop0.jpg"
+  "img": "pano/stop0.jpg",
+  "pitch": 0.12
  },
  {
   "room": "Great Room",
@@ -29,7 +30,8 @@
    697,
    660
   ],
-  "img": "pano/stop1.jpg"
+  "img": "pano/stop1.jpg",
+  "pitch": 0.12
  },
  {
   "room": "Kitchen",
