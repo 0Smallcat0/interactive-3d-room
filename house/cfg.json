@@ -4,8 +4,8 @@
  "title_zh": "Glencoe 獨棟住宅",
  "title_short": "Glencoe Residence",
  "page_title": "Glencoe Residence — Interactive Walkthrough",
- "load_en": "Loading the 3D house — about 30 MB",
- "load_zh": "載入 3D 房子中，約 30 MB",
+ "load_en": "Loading the 3D house",
+ "load_zh": "載入 3D 房子中",
  "stops": [
   {
    "room": "Foyer",
@@ -145,6 +145,18 @@
   "else": "Garden"
  },
  "pano": true,
+ "env": "env.png",
+ "glb": "house2.glb",
+ "collide": true,
+ "lm_file": "lm.webp",
+ "lm0_file": "lm0.webp",
+ "pieces": "pieces.json",
+ "nudge": {
+  "F_potted_plant_04_59": [
+   -0.077,
+   -0.185
+  ]
+ },
  "arrange": true,
  "lead": false,
  "lm0": true,
