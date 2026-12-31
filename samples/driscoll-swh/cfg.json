@@ -4,8 +4,8 @@
  "title_short": "The Driscoll",
  "page_title": "The Driscoll — Interactive Walkthrough Sample",
  "noindex": true,
- "load_en": "Loading the house — about 8 MB",
- "load_zh": "載入房子中，約 8 MB",
+ "load_en": "Loading the house",
+ "load_zh": "載入房子中",
  "stops": [
   {
    "room": "Front Yard",
@@ -178,5 +178,8 @@
   "Garden": "庭院"
  },
  "start": 1,
- "arrange": false
+ "arrange": false,
+ "glb": "house2.glb",
+ "lm_file": "lm.webp",
+ "env": "env.png"
 }

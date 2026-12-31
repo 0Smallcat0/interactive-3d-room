@@ -174,9 +174,18 @@
  "blockers": [
   {
    "note": "closet: the hanging clothes start at x 2.67; the box starts 20 cm short of 2.67 - 0.40 so the eye (20 cm body) stays 40 cm from them",
-   "box": [2.47, -3.4, 3.4, -0.02]
+   "box": [
+    2.47,
+    -3.4,
+    3.4,
+    -0.02
+   ]
   }
  ],
  "solid": true,
- "lm0": true
+ "lm0": true,
+ "glb": "house2.glb",
+ "lm_file": "lm.webp",
+ "lm0_file": "lm0.webp",
+ "env": "env.png"
 }

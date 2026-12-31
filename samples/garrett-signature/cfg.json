@@ -4,8 +4,8 @@
  "title_short": "The Signature",
  "page_title": "The Signature — Interactive Walkthrough Sample",
  "noindex": true,
- "load_en": "Loading the house — about 21 MB",
- "load_zh": "載入房子中，約 21 MB",
+ "load_en": "Loading the house",
+ "load_zh": "載入房子中",
  "stops": [
   {
    "room": "Front Yard",
@@ -197,5 +197,8 @@
   "max": 90
  },
  "start": 2,
- "arrange": false
+ "arrange": false,
+ "glb": "house2.glb",
+ "lm_file": "lm.webp",
+ "env": "env.png"
 }
